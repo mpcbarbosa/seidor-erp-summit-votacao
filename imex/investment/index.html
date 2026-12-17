@@ -251,6 +251,20 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
 
 .grid2 .checks{grid-template-columns:1fr}
 @media (max-width:600px){.ptab{font-size:var(--fs-0)}.ptab th,.ptab td{padding-left:6px;padding-right:6px}.panel{overflow-x:auto}.ptab td small{display:none}.bars{height:240px}}
+
+.sel{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-bottom:22px}.sel .seg{margin-bottom:0}
+.hopt{display:flex;align-items:center;gap:10px}.hopt__l{font-size:var(--fs-0);color:var(--blue-200);letter-spacing:.06em;text-transform:uppercase}
+.seg--h .seg__b{padding:8px 16px;font-size:var(--fs-0)}
+.hoff{margin:0 0 18px;padding:12px 16px;border:1px dashed var(--line-2);border-radius:var(--r);color:var(--mute);font-size:var(--fs-1)}
+#hgrid.off{opacity:.45}
+.tco svg{display:block;width:100%;height:auto}
+.tco .ax{stroke:rgba(169,211,255,.14);stroke-width:1}
+.tco text{fill:#8e9cbb;font-size:12px;font-family:inherit}
+.tco .ls{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.tco .vl{font-size:11px;font-variant-numeric:tabular-nums}
+.tco .be-l{fill:#fff;font-weight:600;font-size:12.5px}
+.tcot{margin-top:18px}
+@media (max-width:700px){.tco .vl{display:none}.tcot th:nth-child(4),.tcot td:nth-child(4){display:none}}
 </style>
 </head>
 <body>
@@ -271,7 +285,7 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
   <div class="wrap">
     <p class="kicker">Seidor for Grupo IMEX · Investment scenario · December 2026</p>
     <h1 id="h-hero">Two ways to run SAP Business One <em>across the IMEX group.</em></h1>
-    <p class="lead">Built on your answers of 8 December: four companies, 49 users, Financials, Inventory, Production and CRM, fully operational by January 2028. You asked for a subscription and a perpetual option, both hosted. Here they are, side by side.</p>
+    <p class="lead">Built on your answers of 8 December: four companies, 49 users, Financials, Inventory, Production and CRM, fully operational by January 2028. You asked for a subscription and a perpetual option. Here they are, side by side, with Cloudiax hosting as an option you can switch on or off.</p>
     <p class="greet" id="greet"></p>
     <div class="cta">
       <a class="btn btn--p" href="#scenarios" data-track="Investimento: Botão ver cenários">See the two scenarios</a>
@@ -299,7 +313,7 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
     </div>
     <div class="grid3" style="margin-top:18px">
       <div class="panel"><p class="panel__k">Integrations</p><h3>Payroll stays in Primavera</h3><p>Primavera and Time Track keep processing salaries. SAP Business One receives the payroll postings for each company.</p></div>
-      <div class="panel"><p class="panel__k">Infrastructure</p><h3>Hosted in both scenarios</h3><p>SAP Business One on SAP HANA in the Cloudiax data centre, with access from the desktop client or the browser (Web Client). No servers to buy or run in Luanda.</p></div>
+      <div class="panel"><p class="panel__k">Infrastructure</p><h3>Cloudiax hosting, optional</h3><p>SAP Business One on SAP HANA in the Cloudiax data centre, with access from the desktop client or the browser (Web Client). No servers to buy or run in Luanda. Switch it off to see the values without hosting.</p></div>
       <div class="panel"><p class="panel__k">Timeline</p><h3>Live in January 2028</h3><p>Blueprint in early 2027, a pilot company and parallel run during 2027, all companies on SAP Business One from the 2028 financial year.</p></div>
     </div>
   </div>
@@ -308,11 +322,11 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
 <section class="sec" id="scenarios" data-sec="inv-scenarios" data-name="Scenarios" aria-labelledby="h-scn">
   <div class="wrap">
     <div class="head"><p class="eyebrow">The two scenarios</p><h2 id="h-scn">Subscription or perpetual licences</h2>
-      <p>Services, add-ons and hosting are the same in both. What changes is how IMEX pays for SAP Business One: a monthly subscription, or licences bought once with annual maintenance. Choose a scenario to see its detail.</p></div>
-    <div class="seg" role="group" aria-label="Scenario">
+      <p>Services, add-ons and hosting are the same in both. What changes is how IMEX pays for SAP Business One: a monthly subscription, or licences bought once with annual maintenance. Choose a scenario to see its detail, with or without Cloudiax hosting.</p></div>
+    <div class="sel"><div class="seg" role="group" aria-label="Scenario">
       <button type="button" class="seg__b" data-s="sub" aria-pressed="true">Subscription</button>
       <button type="button" class="seg__b" data-s="perp" aria-pressed="false">Perpetual</button>
-    </div>
+    </div><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="true">Included</button><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="false">Not included</button></div></div></div>
     <div class="scn">
       <div class="scn__big">
         <div class="kpi"><span>Initial investment</span><b id="k-init"></b><small id="k-init-s"></small></div>
@@ -368,9 +382,11 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
 
 <section class="sec" id="hosting" data-sec="inv-hosting" data-name="Hosting" aria-labelledby="h-host">
   <div class="wrap">
-    <div class="head"><p class="eyebrow">Hosting</p><h2 id="h-host">Cloudiax: SAP Business One run for you</h2>
-      <p>Cloudiax hosts SAP Business One for Seidor customers: servers, SAP HANA, backups, security and updates are included. Every user has both accesses: the full desktop client for daily work and the Web Client in the browser, from Luanda, the plants or on the road.</p></div>
-    <div class="grid2">
+    <div class="head"><p class="eyebrow">Hosting</p><h2 id="h-host">Cloudiax: SAP Business One run for you, as an option</h2>
+      <p>Cloudiax hosts SAP Business One for Seidor customers: servers, SAP HANA, backups, security and updates are included. Every user has both accesses: the full desktop client for daily work and the Web Client in the browser, from Luanda, the plants or on the road. Hosting is optional: without it, IMEX runs SAP Business One on its own infrastructure.</p></div>
+    <div class="sel"><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="true">Included</button><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="false">Not included</button></div></div></div>
+    <p class="hoff" id="hoff" hidden>Hosting is not included in the totals of this page. IMEX would provide and run the servers, SAP HANA, backups and security, outside this proposal.</p>
+    <div class="grid2" id="hgrid">
       <div class="panel">
         <table class="ptab"><thead><tr><th>Item</th><th class="n">Qty</th><th class="n">€/month</th><th class="n">Per month</th></tr></thead>
           <tbody id="hs"></tbody><tfoot id="hs-f"></tfoot></table>
@@ -384,10 +400,12 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
 <section class="sec" id="compare" data-sec="inv-compare" data-name="5-year view" aria-labelledby="h-cmp">
   <div class="wrap">
     <div class="head"><p class="eyebrow">Five-year view</p><h2 id="h-cmp">Where the two lines cross</h2>
-      <p>Cumulative cost of each scenario: initial investment plus recurring costs from year 1. Subscription needs less cash up front. Perpetual becomes cheaper from the year shown below.</p></div>
+      <p>Total cost of ownership: the initial investment at the start, plus the recurring costs of each year. Subscription needs less cash up front. Perpetual becomes cheaper from the point where the lines cross.</p></div>
+    <div class="sel"><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="true">Included</button><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="false">Not included</button></div></div></div>
     <div class="panel">
-      <div class="legend"><span><i class="sw sw--sub"></i>Subscription</span><span><i class="sw sw--perp"></i>Perpetual</span></div>
-      <div class="bars" id="bars" role="img" aria-label="Cumulative cost over five years for both scenarios"></div>
+      <div class="legend"><span><i class="sw sw--sub"></i>A: Subscription</span><span><i class="sw sw--perp"></i>B: Perpetual</span></div>
+      <div class="tco" id="tco" role="img" aria-label="Cumulative cost over five years for both scenarios"></div>
+      <table class="ptab tcot"><thead><tr><th>Cumulative cost</th><th class="n">A: Subscription</th><th class="n">B: Perpetual</th><th class="n">Cheaper</th></tr></thead><tbody id="tcot"></tbody></table>
       <p class="be" id="be"></p>
     </div>
   </div>
@@ -485,6 +503,8 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
   rows("users",D.users.map(function(u){return tr([L(u.n),N(u.p),N(u.l),N(u.p+u.l),u.s]);}));
   document.getElementById("u-p").textContent=D.tot.p;document.getElementById("u-l").textContent=D.tot.l;document.getElementById("u-t").textContent=D.tot.p+D.tot.l;
 
+  var HON=true,CUR="sub";
+  function recOf(k){return D[k].rec-(HON?0:D.host.year);}
   var S={
     sub:{desc:"No licence purchase. SAP Business One is paid monthly per user, with SAP HANA included, for a minimum term of 36 months ("+eur(D.lic.subTerm)+" over the term). Lower cash at the start; the cost continues while you use the system.",
       init:[["Partner add-ons (AGT and Intercompany)",D.addons.lic],["Implementation services, fixed price",D.svc.fixed],["Angolan localisation and Intercompany services",D.svc.loc],["Developments and integrations (estimate)",D.svc.tm],["Go-live and continuous support pack",D.svc.sup],["Seidor discount on services ("+Math.round(D.svc.discPct*100)+"%)",D.svc.disc]],
@@ -493,18 +513,18 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
       init:[["SAP Business One licences and SAP HANA, after discounts",D.lic.perpFinal],["Partner add-ons (AGT and Intercompany)",D.addons.lic],["Implementation services, fixed price",D.svc.fixed],["Angolan localisation and Intercompany services",D.svc.loc],["Developments and integrations (estimate)",D.svc.tm],["Go-live and continuous support pack",D.svc.sup],["Seidor discount on services ("+Math.round(D.svc.discPct*100)+"%)",D.svc.disc]],
       rec:[["SAP maintenance (20%)",D.lic.perpMaint],["Add-on maintenance",D.addons.maint],["Cloudiax hosting",D.host.year]]}
   };
-  var segs=[].slice.call(document.querySelectorAll(".seg__b"));
-  function drawS(k){var s=S[k],d=D[k];
-    document.getElementById("k-init").textContent=eur(d.init);document.getElementById("k-rec").textContent=eur(d.rec);
+  var segs=[].slice.call(document.querySelectorAll(".seg__b[data-s]"));
+  function drawS(k){CUR=k;var s=S[k],d=D[k],rec=recOf(k);
+    document.getElementById("k-init").textContent=eur(d.init);document.getElementById("k-rec").textContent=eur(rec);
     document.getElementById("k-init-s").textContent="one-off, services and "+(k==="perp"?"licences":"add-ons");
-    document.getElementById("k-rec-s").textContent=eur(d.rec/12)+" per month on average";
+    document.getElementById("k-rec-s").textContent=eur(rec/12)+" per month on average"+(HON?", hosting included":", without hosting");
     document.getElementById("k-desc").textContent=s.desc;
     var h=['<tr class="grp"><td>One-off</td><td></td></tr>'];
     s.init.forEach(function(r){h.push(tr([r[0],N(eur(r[1]))]));});
     h.push(tr([{v:"<b>Initial investment</b>"},N("<b>"+eur(d.init)+"</b>")],"tot"));
     h.push('<tr class="grp"><td>Recurring per year</td><td></td></tr>');
-    s.rec.forEach(function(r){h.push(tr([r[0],N(eur(r[1]))]));});
-    h.push(tr([{v:"<b>Recurring per year</b>"},N("<b>"+eur(d.rec)+"</b>")],"tot"));
+    s.rec.forEach(function(r){if(r[0]==="Cloudiax hosting"&&!HON){h.push(tr([{v:"Cloudiax hosting <small>optional, not included</small>"},N("—")]));return;}h.push(tr([r[0],N(eur(r[1]))]));});
+    h.push(tr([{v:"<b>Recurring per year</b>"},N("<b>"+eur(rec)+"</b>")],"tot"));
     rows("k-tab",h);
     segs.forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-s")===k));});}
   segs.forEach(function(b){b.addEventListener("click",function(){var k=b.getAttribute("data-s");drawS(k);track("click","Investimento: Cenário "+(k==="sub"?"Subscrição":"Perpétuo"));});});
@@ -533,10 +553,34 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
   rows("hs",[tr([L("User access, desktop and browser (Combi)"),N(D.tot.p+D.tot.l),N(eur(D.host.user)),N(eur(D.host.user*(D.tot.p+D.tot.l)))]),tr([L("Application Server XXL (8 CPU, 32 GB RAM, 500 GB SSD)"),N(1),N(eur(D.host.srv)),N(eur(D.host.srv))]),tr([L("Additional SAP HANA databases (2 included)"),N(D.host.dbq),N(eur(D.host.db)),N(eur(D.host.db*D.host.dbq))])]);
   document.getElementById("hs-f").innerHTML=tr(["Hosting per month","","",N(eur(D.host.month))])+tr(["Hosting per year","","",N(eur(D.host.year))],"rec");
 
-  var max=Math.max(D.cum.sub[4],D.cum.perp[4]),bh="";
-  for(var y=0;y<5;y++){bh+='<div class="bar__y"><div class="bar__cols"><div class="bar__c bar__c--sub" style="height:'+(100*D.cum.sub[y]/max).toFixed(1)+'%" title="Subscription, year '+(y+1)+'"><span>'+eur(D.cum.sub[y])+'</span></div><div class="bar__c bar__c--perp" style="height:'+(100*D.cum.perp[y]/max).toFixed(1)+'%" title="Perpetual, year '+(y+1)+'"><span>'+eur(D.cum.perp[y])+'</span></div></div><p>Year '+(y+1)+'</p></div>';}
-  document.getElementById("bars").innerHTML=bh;
-  document.getElementById("be").innerHTML="Perpetual starts with <b>"+eur(D.perp.init-D.sub.init)+"</b> more investment and costs <b>"+eur(D.sub.rec-D.perp.rec)+"</b> less every year. It becomes the cheaper option after <b>"+D.breakeven.toFixed(1)+" years</b>, so during year "+Math.ceil(D.breakeven)+". At year 5 the difference is "+eur(D.cum.sub[4]-D.cum.perp[4])+" in favour of perpetual.";
+  function drawCmp(){
+    var hy=HON?0:D.host.year,ra=D.sub.rec-hy,rb=D.perp.rec-hy,A=[],B=[];
+    for(var y=0;y<=5;y++){A.push(D.sub.init+y*ra);B.push(D.perp.init+y*rb);}
+    var be=(D.perp.init-D.sub.init)/(ra-rb),ybe=D.sub.init+be*ra;
+    var W=820,Hh=360,l=70,r=20,t=24,bt=44,mx=Math.max(A[5],B[5])*1.1;
+    function X(v){return l+v*(W-l-r)/5;} function Y(v){return t+(1-v/mx)*(Hh-t-bt);}
+    var s='<svg viewBox="0 0 '+W+' '+Hh+'" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect x="'+X(0)+'" y="'+t+'" width="'+(X(be)-X(0))+'" height="'+(Hh-t-bt)+'" fill="#66b6ff" opacity=".06"/>';
+    s+='<rect x="'+X(be)+'" y="'+t+'" width="'+(X(5)-X(be))+'" height="'+(Hh-t-bt)+'" fill="#2b78ff" opacity=".1"/>';
+    var step=mx>400000?100000:50000;
+    for(var g=0;g<=mx;g+=step){s+='<line class="ax" x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(g)+'" y2="'+Y(g)+'"/><text x="'+(l-8)+'" y="'+(Y(g)+4)+'" text-anchor="end">€'+(g/1000)+'k</text>';}
+    var lab=["Start","Year 1","Year 2","Year 3","Year 4","Year 5"];
+    for(var i=0;i<=5;i++)s+='<text x="'+X(i)+'" y="'+(Hh-bt+22)+'" text-anchor="middle">'+lab[i]+'</text>';
+    function line(arr,c){return '<polyline class="ls" stroke="'+c+'" points="'+arr.map(function(v,i){return X(i)+","+Y(v);}).join(" ")+'"/>'+arr.map(function(v,i){return '<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="4.5" fill="'+c+'"/>';}).join("");}
+    s+=line(A,"#66b6ff")+line(B,"#2b78ff");
+    for(i=0;i<=5;i++){var up=A[i]>B[i];s+='<text class="vl" x="'+(X(i)+(i?0:10))+'" y="'+(Y(A[i])+(up?-12:20))+'" text-anchor="'+(i?'middle':'start')+'" style="fill:#66b6ff">€'+Math.round(A[i]/1000)+'k</text><text class="vl" x="'+(X(i)+(i?0:10))+'" y="'+(Y(B[i])+(up?20:-12))+'" text-anchor="'+(i?'middle':'start')+'" style="fill:#8fb8ff">€'+Math.round(B[i]/1000)+'k</text>';}
+    if(be>0&&be<5){s+='<line x1="'+X(be)+'" x2="'+X(be)+'" y1="'+t+'" y2="'+(Hh-bt)+'" stroke="#8e9cbb" stroke-dasharray="4 4"/><circle cx="'+X(be)+'" cy="'+Y(ybe)+'" r="7" fill="#04050a" stroke="#fff" stroke-width="2"/><text class="be-l" x="'+(X(be)+12)+'" y="'+(Y(ybe)+34)+'">Lines cross after '+be.toFixed(1)+' years</text>';
+      s+='<text x="'+((X(0)+X(be))/2)+'" y="'+(Hh-bt-12)+'" text-anchor="middle" style="fill:#66b6ff;font-style:italic">Subscription costs less</text><text x="'+((X(be)+X(5))/2)+'" y="'+(Hh-bt-12)+'" text-anchor="middle" style="fill:#8fb8ff;font-style:italic">Perpetual costs less</text>';}
+    document.getElementById("tco").innerHTML=s+"</svg>";
+    var rows=[];for(i=0;i<=5;i++){var d=A[i]-B[i];rows.push(tr([i?"End of year "+i:"Start (initial investment)",N(eur(A[i])),N(eur(B[i])),N((d>0?"B":"A")+", by "+eur(Math.abs(d)))]));}
+    document.getElementById("tcot").innerHTML=rows.join("");
+    document.getElementById("be").innerHTML="Perpetual starts with <b>"+eur(D.perp.init-D.sub.init)+"</b> more investment and costs <b>"+eur(ra-rb)+"</b> less every year. It becomes the cheaper option after <b>"+be.toFixed(1)+" years</b>, so during year "+Math.ceil(be)+". At year 5 the difference is "+eur(A[5]-B[5])+" in favour of perpetual."+(HON?" Cloudiax hosting is included in both lines.":" Values without hosting; the crossing point does not change, as hosting is the same in both scenarios.");
+  }
+  var hbs=[].slice.call(document.querySelectorAll(".hseg__b"));
+  function setH(on){HON=on;hbs.forEach(function(b){b.setAttribute("aria-pressed",String((b.getAttribute("data-h")==="1")===on));});
+    document.getElementById("hoff").hidden=on;document.getElementById("hgrid").classList.toggle("off",!on);drawS(CUR);drawCmp();}
+  hbs.forEach(function(b){b.addEventListener("click",function(){var on=b.getAttribute("data-h")==="1";if(on===HON)return;setH(on);track("click","Investimento: Alojamento Cloudiax "+(on?"incluído":"não incluído"));});});
+  drawCmp();
   (function(){var a=document.querySelector('a[data-track="Investimento: Link microsite principal"]');var t0=new URLSearchParams(location.search).get("t");if(a&&t0)a.href+="?t="+encodeURIComponent(t0);})();
 /* tracking (FUP-CRM) */
   var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"http://localhost:3000/api/public":"https://fupcrm.onrender.com/api/public";
