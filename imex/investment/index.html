@@ -313,7 +313,7 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
     </div>
     <div class="grid3" style="margin-top:18px">
       <div class="panel"><p class="panel__k">Integrations</p><h3>Payroll stays in Primavera</h3><p>Primavera and Time Track keep processing salaries. SAP Business One receives the payroll postings for each company.</p></div>
-      <div class="panel"><p class="panel__k">Infrastructure</p><h3>Cloudiax hosting, optional</h3><p>SAP Business One on SAP HANA in the Cloudiax data centre, with access from the desktop client or the browser (Web Client). No servers to buy or run in Luanda. Switch it off to see the values without hosting.</p></div>
+      <div class="panel"><p class="panel__k">Infrastructure</p><h3>Cloudiax hosting, optional</h3><p>SAP Business One on SAP HANA in the Cloudiax data centre, with access from the desktop client or the browser (Web Client). No servers to buy or run in Luanda. It is not included in the values by default; switch it on to add it.</p></div>
       <div class="panel"><p class="panel__k">Timeline</p><h3>Live in January 2028</h3><p>Blueprint in early 2027, a pilot company and parallel run during 2027, all companies on SAP Business One from the 2028 financial year.</p></div>
     </div>
   </div>
@@ -326,7 +326,7 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
     <div class="sel"><div class="seg" role="group" aria-label="Scenario">
       <button type="button" class="seg__b" data-s="sub" aria-pressed="true">Subscription</button>
       <button type="button" class="seg__b" data-s="perp" aria-pressed="false">Perpetual</button>
-    </div><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="true">Included</button><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="false">Not included</button></div></div></div>
+    </div><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="true">Not included</button><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="false">Included</button></div></div></div>
     <div class="scn">
       <div class="scn__big">
         <div class="kpi"><span>Initial investment</span><b id="k-init"></b><small id="k-init-s"></small></div>
@@ -384,9 +384,9 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
   <div class="wrap">
     <div class="head"><p class="eyebrow">Hosting</p><h2 id="h-host">Cloudiax: SAP Business One run for you, as an option</h2>
       <p>Cloudiax hosts SAP Business One for Seidor customers: servers, SAP HANA, backups, security and updates are included. Every user has both accesses: the full desktop client for daily work and the Web Client in the browser, from Luanda, the plants or on the road. Hosting is optional: without it, IMEX runs SAP Business One on its own infrastructure.</p></div>
-    <div class="sel"><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="true">Included</button><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="false">Not included</button></div></div></div>
-    <p class="hoff" id="hoff" hidden>Hosting is not included in the totals of this page. IMEX would provide and run the servers, SAP HANA, backups and security, outside this proposal.</p>
-    <div class="grid2" id="hgrid">
+    <div class="sel"><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="true">Not included</button><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="false">Included</button></div></div></div>
+    <p class="hoff" id="hoff">Hosting is not included in the totals of this page. IMEX would provide and run the servers, SAP HANA, backups and security, outside this proposal.</p>
+    <div class="grid2 off" id="hgrid">
       <div class="panel">
         <table class="ptab"><thead><tr><th>Item</th><th class="n">Qty</th><th class="n">€/month</th><th class="n">Per month</th></tr></thead>
           <tbody id="hs"></tbody><tfoot id="hs-f"></tfoot></table>
@@ -401,7 +401,7 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
   <div class="wrap">
     <div class="head"><p class="eyebrow">Five-year view</p><h2 id="h-cmp">Where the two lines cross</h2>
       <p>Total cost of ownership: the initial investment at the start, plus the recurring costs of each year. Subscription needs less cash up front. Perpetual becomes cheaper from the point where the lines cross.</p></div>
-    <div class="sel"><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="true">Included</button><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="false">Not included</button></div></div></div>
+    <div class="sel"><div class="hopt"><span class="hopt__l">Cloudiax hosting</span><div class="seg seg--h" role="group" aria-label="Cloudiax hosting"><button type="button" class="hseg__b seg__b" data-h="0" aria-pressed="true">Not included</button><button type="button" class="hseg__b seg__b" data-h="1" aria-pressed="false">Included</button></div></div></div>
     <div class="panel">
       <div class="legend"><span><i class="sw sw--sub"></i>A: Subscription</span><span><i class="sw sw--perp"></i>B: Perpetual</span></div>
       <div class="tco" id="tco" role="img" aria-label="Cumulative cost over five years for both scenarios"></div>
@@ -503,7 +503,7 @@ body.sent .js-contact-top{opacity:.55;pointer-events:none}
   rows("users",D.users.map(function(u){return tr([L(u.n),N(u.p),N(u.l),N(u.p+u.l),u.s]);}));
   document.getElementById("u-p").textContent=D.tot.p;document.getElementById("u-l").textContent=D.tot.l;document.getElementById("u-t").textContent=D.tot.p+D.tot.l;
 
-  var HON=true,CUR="sub";
+  var HON=false,CUR="sub";
   function recOf(k){return D[k].rec-(HON?0:D.host.year);}
   var S={
     sub:{desc:"No licence purchase. SAP Business One is paid monthly per user, with SAP HANA included, for a minimum term of 36 months ("+eur(D.lic.subTerm)+" over the term). Lower cash at the start; the cost continues while you use the system.",
