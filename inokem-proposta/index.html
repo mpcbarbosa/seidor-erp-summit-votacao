@@ -358,7 +358,7 @@ textarea{resize:vertical;min-height:80px}
       <table class="ptab qtab"><thead><tr><th>Componente</th><th class="n">Valor de tabela</th><th class="n">Desconto</th><th class="n">Valor final</th></tr></thead><tbody><tr class="qsec"><td colspan="4">Licenciamento perpétuo</td></tr><tr><td>Licenças SAP Business One (5 Professional + 3 Limited)</td><td class="n">17.700,00 €</td><td class="n dsc">25%</td><td class="n">13.275,00 €</td></tr><tr><td>Licenças M2U Logistics (conector ERP + 2 terminais PDA)</td><td class="n">3.860,00 €</td><td class="n dsc">25%</td><td class="n">2.895,00 €</td></tr><tr><td>Licenças Microsoft SQL Server (8 utilizadores)</td><td class="n">1.400,00 €</td><td class="n dsc">—</td><td class="n">1.400,00 €</td></tr><tr class="qsub"><td>Subtotal licenciamento</td><td class="n">22.960,00 €</td><td class="n dsc">23%</td><td class="n">17.570,00 €</td></tr><tr class="qsec"><td colspan="4">Serviços Seidor</td></tr><tr><td>Implementação Seidor — preço fechado, 50 dias</td><td class="n">22.727,27 €</td><td class="n dsc">15%</td><td class="n">19.318,18 €</td></tr><tr><td>Desenvolvimentos e integrações — Time & Materials, 15 dias (estimativa)</td><td class="n">6.750,00 €</td><td class="n dsc">15%</td><td class="n">5.737,50 €</td></tr><tr><td>Bolsa de horas — suporte ao arranque e suporte continuado, 64 horas</td><td class="n">3.520,00 €</td><td class="n dsc">15%</td><td class="n">2.992,00 €</td></tr><tr class="qsub"><td>Subtotal serviços Seidor</td><td class="n">32.997,27 €</td><td class="n dsc">15%</td><td class="n">28.047,68 €</td></tr><tr class="qsec"><td colspan="4">Serviços Moving2U</td></tr><tr><td>Serviços de implementação M2U Logistics (Moving2U)</td><td class="n">3.300,00 €</td><td class="n dsc">25%</td><td class="n">2.475,00 €</td></tr><tr class="qtot"><td>Total investimento inicial</td><td class="n">59.257,27 €</td><td class="n dsc">19%</td><td class="n">48.092,68 €</td></tr><tr class="qsec"><td colspan="4">Valores recorrentes, por ano</td></tr><tr><td>Manutenção anual SAP Business One e Microsoft SQL Server (20%)</td><td class="n"></td><td class="n"></td><td class="n">3.820,00 €/ano</td></tr><tr><td>Manutenção anual M2U Logistics (20%)</td><td class="n"></td><td class="n"></td><td class="n">772,00 €/ano</td></tr><tr class="qtot"><td>Total recorrente anual</td><td class="n"></td><td class="n"></td><td class="n">4.592,00 €/ano</td></tr></tbody></table>
       <ul class="ticks" style="margin-top:16px"><li>Descontos de 25% nas licenças SAP Business One e M2U Logistics, 15% nos serviços Seidor e 25% nos serviços Moving2U. As licenças Microsoft SQL Server não têm desconto.</li>
       <li class="cond">Condições válidas para assinatura dos contratos até 23 de dezembro de 2026.</li>
-      <li>A implementação considera 50 dias. O número de dias poderá ser ajustado em função do resultado do levantamento de necessidades, sempre dentro do intervalo de 50 a 65 dias; no máximo, o investimento inicial fica em 53.888,14 €.</li></ul>
+      <li>A implementação considera 50 dias. O número de dias poderá ser ajustado em função do resultado do levantamento de necessidades e dos workshops da fase Explore, incluindo o processo de produção, sempre dentro do intervalo de 50 a 65 dias; no máximo, o investimento inicial fica em 53.888,14 €.</li></ul>
     </div>
     <div class="board2">
       <p class="cap">Investimento inicial estimado. Toque numa parte da barra ou da lista para ver o que inclui.</p>
@@ -384,7 +384,7 @@ textarea{resize:vertical;min-height:80px}
 <section class="sec" id="ambito" aria-labelledby="h-amb">
   <div class="wrap">
     <div class="head"><h2 id="h-amb">O que a proposta cobre</h2>
-      <p>Uma solução única para as duas empresas: o SAP Business One como sistema central, o M2U Logistics para o armazém em PDA e a ligação à loja online que já têm. Tudo o que está abaixo entra no valor proposto, exceto a produção da BIOKEM, que fica para uma fase posterior.</p></div>
+      <p>Uma solução única para as duas empresas: o SAP Business One como sistema central, o M2U Logistics para o armazém em PDA e a ligação à loja online que já têm. Tudo o que está abaixo entra no valor proposto, incluindo a gestão da produção standard da BIOKEM.</p></div>
     <div class="cards" id="scope"></div>
   </div>
 </section>
@@ -403,7 +403,7 @@ textarea{resize:vertical;min-height:80px}
 <section class="sec" id="plano" aria-labelledby="h-pla">
   <div class="wrap">
     <div class="head"><h2 id="h-pla">Arranque por fases</h2>
-      <p>Cada fase entra em produção quando está pronta, sem esperar pelas outras. A faturação e a contabilidade arrancam primeiro, o armazém a seguir. A produção da BIOKEM fica para uma fase posterior, depois do arranque do ERP, e não está incluída nos valores.</p></div>
+      <p>Cada área entra em funcionamento quando está pronta, sem esperar pelas outras. A faturação e a contabilidade arrancam primeiro, o armazém a seguir e depois a produção da BIOKEM, que faz parte deste projeto.</p></div>
     <div class="phases" id="phases"></div>
     <p class="small" style="margin-top:18px">Calendário indicativo: depende da data de adjudicação e da disponibilidade da vossa equipa para workshops, testes e migração.</p>
   </div>
@@ -495,7 +495,7 @@ const SCOPE = [
   ['Compras, vendas e stocks', 'Encomendas, receção, lotes com validade, localizações no armazém, kits de venda e devoluções, com permissões por utilizador.'],
   ['Armazém em PDA', 'M2U Logistics em 2 terminais: receção, arrumação, separação, expedição com etiqueta SSCC e inventários, tudo lido por código de barras.'],
   ['Loja online Shopkit', 'Integração em tempo real: artigos e kits para a loja, encomendas e estados para o SAP, trackings DPD de volta. O Shopkit mantém-se.'],
-  ['Gestão da produção e Processos de Negócio (fase posterior)', 'Listas técnicas, ordens de fabrico, transformação de granel e quarentena. Entra depois do arranque do ERP e não está incluída nos valores: estimamos 10 a 15 dias.'],
+  ['Gestão da produção (BIOKEM)', 'Processo standard do SAP Business One: listas técnicas, ordens de fabrico com transformação de granel, lotes e quarentena, MRP e recursos para a capacidade das máquinas. Detalhe a definir nos workshops da fase Explore.'],
 ];
 $('scope').innerHTML = SCOPE.map((s, i) => `<article class="card"><span class="card__n">${String(i + 1).padStart(2, '0')}</span><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></article>`).join('');
 
@@ -505,7 +505,7 @@ const SVC = [
   {t:'Implementação Seidor', k:'Preço fechado', v:eur(seidor(MIN) * .85, true), s:'50 dias, ajustável até 65', html:() => `
     <p class="panel__k">Preço fechado · 450 €/dia consultoria, 500 €/dia gestão de projeto</p>
     <div class="svc__big">${eur(seidor(MIN) * .85, true)}</div>
-    <p class="svc__sub">50 dias, incluindo 10% de gestão de projeto, com 15% de desconto (tabela: ${eur(seidor(MIN), true)}). O número de dias poderá ser ajustado em função do resultado do levantamento de necessidades, sempre dentro do intervalo de 50 a 65 dias (no máximo, ${eur(seidor(MAX) * .85, true)}).</p>
+    <p class="svc__sub">50 dias, incluindo a gestão da produção standard e 10% de gestão de projeto, com 15% de desconto (tabela: ${eur(seidor(MIN), true)}). O número de dias poderá ser ajustado em função do resultado dos workshops da fase Explore, incluindo o processo de produção, sempre dentro do intervalo de 50 a 65 dias (no máximo, ${eur(seidor(MAX) * .85, true)}).</p>
     <div class="days" aria-hidden="true"><i style="left:${MIN / 90 * 100}%;width:${(MAX - MIN) / 90 * 100}%"></i></div>
     <div class="days__l"><span>0 dias</span><span>50 dias, ajustável até 65</span><span>90</span></div>
     <ul class="ticks" style="margin-top:20px">
@@ -544,10 +544,10 @@ showSvc(0);
 
 /* ---- plano ---- */
 const PH = [
-  ['Análise', 'Workshops por área, desenho dos kits e da integração com o Shopkit. Confirma o número de dias da implementação.', 'dezembro a janeiro', 15],
+  ['Análise (fase Explore)', 'Workshops por área, desenho dos kits, do processo de produção e da integração com o Shopkit. Confirma o número de dias da implementação.', 'dezembro a janeiro', 15],
   ['Arranque 1', 'Finanças e localização PT, compras, vendas e faturação, stocks e integração Shopkit fase 1.', 'início do ano, ou fevereiro a março no cenário realista', 45],
   ['Arranque 2', 'Armazém com M2U Logistics: receção, arrumação, separação, expedição e inventários.', '4 a 6 semanas depois do arranque 1', 70],
-  ['Fase posterior', 'Gestão da produção e Processos de Negócio, incluindo a transformação de granel. Não incluída nesta proposta: estimativa de 10 a 15 dias.', 'depois do arranque do ERP', 100],
+  ['Arranque 3', 'Gestão da produção da BIOKEM: listas técnicas, ordens de fabrico, transformação de granel, lotes, MRP e recursos.', 'depois do arranque 1, com data a fechar na fase Explore', 100],
 ];
 $('phases').innerHTML = PH.map((p, i) => `<article class="ph"><div class="ph__bar"><i style="width:${p[3]}%"></i></div><span class="ph__n">Fase ${i + 1}</span><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p><time>${esc(p[2])}</time></article>`).join('');
 
